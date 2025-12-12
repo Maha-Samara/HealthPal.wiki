@@ -193,11 +193,10 @@ A demo video will be added here once available.
 
 ## **🔷 UML Diagram**
 
-You can insert your UML diagram image later here.
+<img width="1396" height="1141" alt="UML" src="https://github.com/user-attachments/assets/1bcd6231-cb33-49cb-8294-7646a8376e1f" />
 
-Example placeholder:
+***
 
-UML diagram coming soon…
 
 🌟 Thank You for Exploring HealthPal!
 
