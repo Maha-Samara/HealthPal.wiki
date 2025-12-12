@@ -187,7 +187,7 @@ The collection includes all request examples, response formats, and detailed par
 ## **🎥 Demo**
 
 A demo video will be added here once available.
-[View Demo](#) (placeholder)
+[View Demo](https://drive.google.com/file/d/1AtDXmHwg2l0t2oAtStNOiegvBCqUKp6a/view?usp=sharing)
 
 ***
 
