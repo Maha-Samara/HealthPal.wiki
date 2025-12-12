@@ -180,7 +180,7 @@ Entry point of the application — launches the server.
 All API endpoints are documented in Postman.
 The collection includes all request examples, response formats, and detailed parameter descriptions.
 
-(You can add the Postman link here later)
+[Postman Documentation](https://sewarasaad21-2098702.postman.co/workspace/8b9c9c20-bb02-4034-874f-333b308506e9/documentation/49723859-ff63ddf4-3f0f-40f4-9c0f-7ce0a0f639e1)
 
 ***
 
