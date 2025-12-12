@@ -1,5 +1,5 @@
 # 🏥 Welcome to the HealthPal Backend Wiki 
-
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4ba24aef-e2ce-4ac0-8fed-f63450950e8e" />
 
 ## **📌 Overview**
 
